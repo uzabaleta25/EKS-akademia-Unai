@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+
+        <record id="ikastaroa_1" model="akademia.ikastaroa">
+            <field name="name">Python Hasieratik</field>
+            <field name="deskribapena">Python programazio-lengoaiaren oinarriak ikasteko ikastaroa.</field>
+        </record>
+
+        <record id="ikastaroa_2" model="akademia.ikastaroa">
+            <field name="name">Odoo Garapena</field>
+            <field name="deskribapena">Odoo 19 moduluak sortzen ikasteko ikastaro praktikoa.</field>
+        </record>
+
+        <record id="ikastaroa_3" model="akademia.ikastaroa">
+            <field name="name">Datu-baseak eta SQL</field>
+            <field name="deskribapena">PostgreSQL eta kontsulta erlazionalak menperatzeko ikastaroa.</field>
+        </record>
+
+    </data>
+</odoo>
