@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Ikastaroak ikusteko leiho-ekintza -->
+    <record id="ikastaroa_list_action" model="ir.actions.act_window">
+        <field name="name">Ikastaroak</field>
+        <field name="res_model">akademia.ikastaroa</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Sortu lehen ikastaroa!</p>
+        </field>
+    </record>
+
+    <!-- Menu nagusia -->
+    <menuitem id="menu_root" name="Akademia"/>
+
+    <!-- Ekintzara lotutako menua (gurasoa: menu_root) -->
+    <menuitem id="ikastaroa_menu" name="Ikastaroak" parent="menu_root" action="ikastaroa_list_action"/>
+</odoo>

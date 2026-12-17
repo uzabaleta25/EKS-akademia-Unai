@@ -25,6 +25,7 @@ Long description of module's purpose
     'data': [
         'security/ir.model.access.csv',
         'data/akademia_ikastaroa_data.xml',
+        'views/akademia_ikastaroa_views.xml',
         'views/views.xml',
         'views/templates.xml',
     ],
