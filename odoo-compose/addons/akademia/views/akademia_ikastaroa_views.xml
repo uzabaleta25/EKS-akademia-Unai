@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <odoo>
+    <!-- Ikastaroaren formulario-bista -->
+    <record id="akademia_ikastaroa_view_form" model="ir.ui.view">
+        <field name="name">akademia.ikastaroa.form</field>
+        <field name="model">akademia.ikastaroa</field>
+        <field name="arch" type="xml">
+            <form string="Ikastaroa">
+                <sheet>
+                    <group>
+                        <field name="name"/>
+                        <field name="deskribapena"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- Ikastaroaren zerrenda-bista (Odoo 19: <list>) -->
+    <record id="akademia_ikastaroa_view_list" model="ir.ui.view">
+        <field name="name">akademia.ikastaroa.list</field>
+        <field name="model">akademia.ikastaroa</field>
+        <field name="arch" type="xml">
+            <list string="Ikastaroak">
+                <field name="name"/>
+                <field name="deskribapena"/>
+            </list>
+        </field>
+    </record>
+
     <!-- Ikastaroak ikusteko leiho-ekintza -->
     <record id="ikastaroa_list_action" model="ir.actions.act_window">
         <field name="name">Ikastaroak</field>
